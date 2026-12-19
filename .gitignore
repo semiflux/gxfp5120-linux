@@ -1,0 +1,15 @@
+# Build trees and checkouts
+build/
+_b/
+refs/
+
+# Local key material
+psk.bin
+psk_raw32.bin
+
+# Local captures
+*.cap
+
+# Python cache
+__pycache__/
+*.pyc
